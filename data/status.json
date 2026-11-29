@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-28T04:25:04.957701Z",
+  "run_time": "2026-11-29T03:23:53.306168Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 21,
-  "open": 15959,
-  "new_today": 210,
-  "removed_today": 327,
+  "days_with_success": 22,
+  "open": 15856,
+  "new_today": 11,
+  "removed_today": 115,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -149,17 +149,17 @@
     {
       "name": "fidelity",
       "ok": true,
-      "count": 850
+      "count": 848
     },
     {
       "name": "southwest",
       "ok": true,
-      "count": 25
+      "count": 20
     },
     {
       "name": "tysonfoods",
       "ok": true,
-      "count": 710
+      "count": 696
     },
     {
       "name": "jbhunt",
@@ -169,7 +169,7 @@
     {
       "name": "uasys",
       "ok": true,
-      "count": 812
+      "count": 799
     },
     {
       "name": "q2",
@@ -189,12 +189,12 @@
     {
       "name": "blackrock",
       "ok": true,
-      "count": 283
+      "count": 278
     },
     {
       "name": "barclays",
       "ok": true,
-      "count": 639
+      "count": 631
     },
     {
       "name": "guggenheim",
@@ -209,12 +209,12 @@
     {
       "name": "keybank",
       "ok": true,
-      "count": 614
+      "count": 597
     },
     {
       "name": "jll",
       "ok": true,
-      "count": 547
+      "count": 542
     },
     {
       "name": "intuitive",
@@ -234,12 +234,12 @@
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 2896
+      "count": 2885
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3990
+      "count": 3975
     },
     {
       "name": "commercebank",
@@ -249,7 +249,7 @@
     {
       "name": "federalreserve",
       "ok": true,
-      "count": 145
+      "count": 137
     }
   ]
 }
