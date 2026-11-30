@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-29T03:23:53.306168Z",
+  "run_time": "2026-11-30T03:50:53.584467Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 22,
-  "open": 15856,
-  "new_today": 11,
-  "removed_today": 115,
+  "days_with_success": 23,
+  "open": 15653,
+  "new_today": 31,
+  "removed_today": 241,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -149,17 +149,17 @@
     {
       "name": "fidelity",
       "ok": true,
-      "count": 848
+      "count": 846
     },
     {
       "name": "southwest",
       "ok": true,
-      "count": 20
+      "count": 18
     },
     {
       "name": "tysonfoods",
       "ok": true,
-      "count": 696
+      "count": 694
     },
     {
       "name": "jbhunt",
@@ -169,12 +169,12 @@
     {
       "name": "uasys",
       "ok": true,
-      "count": 799
+      "count": 792
     },
     {
       "name": "q2",
       "ok": true,
-      "count": 65
+      "count": 59
     },
     {
       "name": "umb",
@@ -184,17 +184,17 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 331
+      "count": 330
     },
     {
       "name": "blackrock",
       "ok": true,
-      "count": 278
+      "count": 249
     },
     {
       "name": "barclays",
       "ok": true,
-      "count": 631
+      "count": 587
     },
     {
       "name": "guggenheim",
@@ -204,22 +204,22 @@
     {
       "name": "morningstar",
       "ok": true,
-      "count": 179
+      "count": 177
     },
     {
       "name": "keybank",
       "ok": true,
-      "count": 597
+      "count": 596
     },
     {
       "name": "jll",
       "ok": true,
-      "count": 542
+      "count": 474
     },
     {
       "name": "intuitive",
       "ok": true,
-      "count": 855
+      "count": 856
     },
     {
       "name": "rrdonnelley",
@@ -229,17 +229,17 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 413
+      "count": 412
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 2885
+      "count": 2878
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3975
+      "count": 3944
     },
     {
       "name": "commercebank",
@@ -249,7 +249,7 @@
     {
       "name": "federalreserve",
       "ok": true,
-      "count": 137
+      "count": 136
     }
   ]
 }
