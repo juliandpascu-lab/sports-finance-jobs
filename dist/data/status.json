@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-02T17:56:44.200664Z",
+  "run_time": "2026-12-03T21:55:16.435721Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 25,
-  "open": 15363,
-  "new_today": 397,
-  "removed_today": 402,
+  "days_with_success": 26,
+  "open": 15454,
+  "new_today": 399,
+  "removed_today": 356,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -29,12 +29,12 @@
     {
       "name": "hudl",
       "ok": true,
-      "count": 37
+      "count": 36
     },
     {
       "name": "geniussports",
       "ok": true,
-      "count": 32
+      "count": 30
     },
     {
       "name": "seatgeek",
@@ -49,7 +49,7 @@
     {
       "name": "fanaticsfbg",
       "ok": true,
-      "count": 113
+      "count": 110
     },
     {
       "name": "theathletic",
@@ -59,17 +59,17 @@
     {
       "name": "legend",
       "ok": true,
-      "count": 20
+      "count": 25
     },
     {
       "name": "flosports",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     {
       "name": "novig",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "name": "onyx",
@@ -79,7 +79,7 @@
     {
       "name": "brodie_rec_league",
       "ok": true,
-      "count": 47
+      "count": 48
     },
     {
       "name": "campusapps",
@@ -99,7 +99,7 @@
     {
       "name": "glcadvisors",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "solomonpartnersprofessionals",
@@ -109,7 +109,7 @@
     {
       "name": "saxllp",
       "ok": true,
-      "count": 13
+      "count": 12
     },
     {
       "name": "offdeal",
@@ -119,12 +119,12 @@
     {
       "name": "fourhands",
       "ok": true,
-      "count": 31
+      "count": 29
     },
     {
       "name": "capitalfarmcredit",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     {
       "name": "successacademycharterschool",
@@ -134,7 +134,7 @@
     {
       "name": "taketwo",
       "ok": true,
-      "count": 31
+      "count": 33
     },
     {
       "name": "utaustin",
@@ -143,8 +143,8 @@
     },
     {
       "name": "nutrabolt",
-      "ok": true,
-      "count": 21
+      "ok": false,
+      "count": 0
     },
     {
       "name": "fidelity",
@@ -153,8 +153,8 @@
     },
     {
       "name": "southwest",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 32
     },
     {
       "name": "tysonfoods",
@@ -219,27 +219,27 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 862
+      "count": 869
     },
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 616
+      "count": 615
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 414
+      "count": 411
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 2979
+      "count": 3036
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3791
+      "count": 3819
     },
     {
       "name": "commercebank",
