@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-05T03:58:03.725341Z",
+  "run_time": "2026-12-06T03:37:03.489855Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 28,
-  "open": 15517,
-  "new_today": 276,
-  "removed_today": 243,
+  "days_with_success": 29,
+  "open": 15506,
+  "new_today": 40,
+  "removed_today": 55,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -173,8 +173,8 @@
     },
     {
       "name": "q2",
-      "ok": true,
-      "count": 72
+      "ok": false,
+      "count": 0
     },
     {
       "name": "umb",
@@ -183,8 +183,8 @@
     },
     {
       "name": "capitalone",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 316
     },
     {
       "name": "blackrock",
@@ -219,12 +219,12 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 853
+      "count": 850
     },
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 621
+      "count": 618
     },
     {
       "name": "experian",
@@ -234,12 +234,12 @@
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3092
+      "count": 3093
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3818
+      "count": 3814
     },
     {
       "name": "commercebank",
