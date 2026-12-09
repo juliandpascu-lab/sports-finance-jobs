@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-08T07:57:41.183015Z",
+  "run_time": "2026-12-09T07:19:40.358970Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 31,
-  "open": 15424,
-  "new_today": 242,
-  "removed_today": 365,
+  "days_with_success": 32,
+  "open": 15413,
+  "new_today": 167,
+  "removed_today": 197,
   "sources": [
     {
       "name": "baltimoreorioles",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "name": "nflcareers",
       "ok": true,
-      "count": 38
+      "count": 40
     },
     {
       "name": "lions",
@@ -24,17 +24,17 @@
     {
       "name": "fccincinnati",
       "ok": true,
-      "count": 22
+      "count": 24
     },
     {
       "name": "hudl",
       "ok": true,
-      "count": 37
+      "count": 36
     },
     {
       "name": "geniussports",
       "ok": true,
-      "count": 33
+      "count": 37
     },
     {
       "name": "seatgeek",
@@ -49,7 +49,7 @@
     {
       "name": "fanaticsfbg",
       "ok": true,
-      "count": 106
+      "count": 104
     },
     {
       "name": "theathletic",
@@ -59,12 +59,12 @@
     {
       "name": "legend",
       "ok": true,
-      "count": 21
+      "count": 20
     },
     {
       "name": "flosports",
       "ok": true,
-      "count": 19
+      "count": 17
     },
     {
       "name": "novig",
@@ -129,7 +129,7 @@
     {
       "name": "successacademycharterschool",
       "ok": true,
-      "count": 87
+      "count": 86
     },
     {
       "name": "taketwo",
@@ -144,7 +144,7 @@
     {
       "name": "nutrabolt",
       "ok": true,
-      "count": 21
+      "count": 20
     },
     {
       "name": "fidelity",
@@ -184,7 +184,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 319
+      "count": 324
     },
     {
       "name": "blackrock",
@@ -219,27 +219,27 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 851
+      "count": 845
     },
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 600
+      "count": 606
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 416
+      "count": 422
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3066
+      "count": 3045
     },
     {
       "name": "jpmorgan",
-      "ok": true,
-      "count": 3768
+      "ok": false,
+      "count": 0
     },
     {
       "name": "commercebank",
