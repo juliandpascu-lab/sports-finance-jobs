@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-10T10:57:36.754623Z",
+  "run_time": "2026-12-11T11:52:08.119166Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 33,
-  "open": 15534,
-  "new_today": 504,
-  "removed_today": 441,
+  "days_with_success": 34,
+  "open": 15504,
+  "new_today": 268,
+  "removed_today": 330,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -14,7 +14,7 @@
     {
       "name": "nflcareers",
       "ok": true,
-      "count": 47
+      "count": 46
     },
     {
       "name": "lions",
@@ -29,17 +29,17 @@
     {
       "name": "hudl",
       "ok": true,
-      "count": 38
+      "count": 37
     },
     {
       "name": "geniussports",
       "ok": true,
-      "count": 36
+      "count": 31
     },
     {
       "name": "seatgeek",
       "ok": true,
-      "count": 38
+      "count": 39
     },
     {
       "name": "sbnation",
@@ -49,7 +49,7 @@
     {
       "name": "fanaticsfbg",
       "ok": true,
-      "count": 99
+      "count": 98
     },
     {
       "name": "theathletic",
@@ -109,7 +109,7 @@
     {
       "name": "saxllp",
       "ok": true,
-      "count": 13
+      "count": 14
     },
     {
       "name": "offdeal",
@@ -134,7 +134,7 @@
     {
       "name": "taketwo",
       "ok": true,
-      "count": 35
+      "count": 34
     },
     {
       "name": "utaustin",
@@ -153,8 +153,8 @@
     },
     {
       "name": "southwest",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 24
     },
     {
       "name": "tysonfoods",
@@ -184,7 +184,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 325
+      "count": 314
     },
     {
       "name": "blackrock",
@@ -219,27 +219,27 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 837
+      "count": 857
     },
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 600
+      "count": 609
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 411
+      "count": 415
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3209
+      "count": 3237
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3742
+      "count": 3677
     },
     {
       "name": "commercebank",
