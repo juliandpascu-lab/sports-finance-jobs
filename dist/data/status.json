@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-13T09:51:35.365014Z",
+  "run_time": "2026-12-14T10:20:53.966948Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 36,
-  "open": 15490,
-  "new_today": 5,
-  "removed_today": 38,
+  "days_with_success": 37,
+  "open": 15435,
+  "new_today": 24,
+  "removed_today": 85,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -29,7 +29,7 @@
     {
       "name": "hudl",
       "ok": true,
-      "count": 38
+      "count": 37
     },
     {
       "name": "geniussports",
@@ -129,7 +129,7 @@
     {
       "name": "successacademycharterschool",
       "ok": true,
-      "count": 90
+      "count": 91
     },
     {
       "name": "taketwo",
@@ -219,7 +219,7 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 864
+      "count": 859
     },
     {
       "name": "rrdonnelley",
@@ -229,17 +229,17 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 418
+      "count": 422
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3259
+      "count": 3231
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3626
+      "count": 3600
     },
     {
       "name": "commercebank",
