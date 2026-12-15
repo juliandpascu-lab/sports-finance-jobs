@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-14T10:20:53.966948Z",
+  "run_time": "2026-12-15T16:19:27.495045Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 37,
-  "open": 15435,
-  "new_today": 24,
-  "removed_today": 85,
+  "days_with_success": 38,
+  "open": 15337,
+  "new_today": 336,
+  "removed_today": 494,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -14,7 +14,7 @@
     {
       "name": "nflcareers",
       "ok": true,
-      "count": 44
+      "count": 40
     },
     {
       "name": "lions",
@@ -29,7 +29,7 @@
     {
       "name": "hudl",
       "ok": true,
-      "count": 37
+      "count": 35
     },
     {
       "name": "geniussports",
@@ -49,12 +49,12 @@
     {
       "name": "fanaticsfbg",
       "ok": true,
-      "count": 97
+      "count": 93
     },
     {
       "name": "theathletic",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "name": "legend",
@@ -84,7 +84,7 @@
     {
       "name": "campusapps",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "ducerapartnerscampus",
@@ -94,7 +94,7 @@
     {
       "name": "financialtechnologypartners",
       "ok": true,
-      "count": 25
+      "count": 24
     },
     {
       "name": "glcadvisors",
@@ -109,7 +109,7 @@
     {
       "name": "saxllp",
       "ok": true,
-      "count": 14
+      "count": 15
     },
     {
       "name": "offdeal",
@@ -119,12 +119,12 @@
     {
       "name": "fourhands",
       "ok": true,
-      "count": 29
+      "count": 26
     },
     {
       "name": "capitalfarmcredit",
       "ok": true,
-      "count": 13
+      "count": 14
     },
     {
       "name": "successacademycharterschool",
@@ -134,7 +134,7 @@
     {
       "name": "taketwo",
       "ok": true,
-      "count": 32
+      "count": 31
     },
     {
       "name": "utaustin",
@@ -144,7 +144,7 @@
     {
       "name": "nutrabolt",
       "ok": true,
-      "count": 19
+      "count": 21
     },
     {
       "name": "fidelity",
@@ -184,7 +184,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 318
+      "count": 309
     },
     {
       "name": "blackrock",
@@ -219,7 +219,7 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 859
+      "count": 841
     },
     {
       "name": "rrdonnelley",
@@ -229,17 +229,17 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 422
+      "count": 417
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3231
+      "count": 3202
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3600
+      "count": 3574
     },
     {
       "name": "commercebank",
