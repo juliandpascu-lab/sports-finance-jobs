@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-19T01:46:51.813283Z",
+  "run_time": "2026-12-20T01:33:31.066011Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 42,
-  "open": 15564,
-  "new_today": 320,
-  "removed_today": 259,
+  "days_with_success": 43,
+  "open": 15597,
+  "new_today": 290,
+  "removed_today": 308,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -29,7 +29,7 @@
     {
       "name": "hudl",
       "ok": true,
-      "count": 48
+      "count": 47
     },
     {
       "name": "geniussports",
@@ -153,8 +153,8 @@
     },
     {
       "name": "southwest",
-      "ok": true,
-      "count": 35
+      "ok": false,
+      "count": 0
     },
     {
       "name": "tysonfoods",
@@ -198,8 +198,8 @@
     },
     {
       "name": "guggenheim",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0
     },
     {
       "name": "morningstar",
@@ -219,27 +219,27 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 830
+      "count": 832
     },
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 623
+      "count": 624
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 396
+      "count": 395
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3419
+      "count": 3417
     },
     {
       "name": "jpmorgan",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 3613
     },
     {
       "name": "commercebank",
