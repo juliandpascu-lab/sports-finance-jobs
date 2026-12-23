@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-22T03:37:26.501091Z",
+  "run_time": "2026-12-23T02:59:47.246296Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 45,
-  "open": 15571,
-  "new_today": 270,
-  "removed_today": 326,
+  "days_with_success": 46,
+  "open": 15631,
+  "new_today": 293,
+  "removed_today": 271,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -29,12 +29,12 @@
     {
       "name": "hudl",
       "ok": true,
-      "count": 52
+      "count": 55
     },
     {
       "name": "geniussports",
       "ok": true,
-      "count": 26
+      "count": 27
     },
     {
       "name": "seatgeek",
@@ -49,7 +49,7 @@
     {
       "name": "fanaticsfbg",
       "ok": true,
-      "count": 85
+      "count": 83
     },
     {
       "name": "theathletic",
@@ -64,7 +64,7 @@
     {
       "name": "flosports",
       "ok": true,
-      "count": 15
+      "count": 14
     },
     {
       "name": "novig",
@@ -109,7 +109,7 @@
     {
       "name": "saxllp",
       "ok": true,
-      "count": 15
+      "count": 16
     },
     {
       "name": "offdeal",
@@ -144,7 +144,7 @@
     {
       "name": "nutrabolt",
       "ok": true,
-      "count": 20
+      "count": 21
     },
     {
       "name": "fidelity",
@@ -153,8 +153,8 @@
     },
     {
       "name": "southwest",
-      "ok": true,
-      "count": 32
+      "ok": false,
+      "count": 0
     },
     {
       "name": "tysonfoods",
@@ -184,7 +184,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 330
+      "count": 326
     },
     {
       "name": "blackrock",
@@ -219,27 +219,27 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 841
+      "count": 843
     },
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 624
+      "count": 621
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 387
+      "count": 382
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3385
+      "count": 3374
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3612
+      "count": 3690
     },
     {
       "name": "commercebank",
