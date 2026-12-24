@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-23T02:59:47.246296Z",
+  "run_time": "2026-12-24T02:58:18.153793Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 46,
-  "open": 15631,
-  "new_today": 293,
-  "removed_today": 271,
+  "days_with_success": 47,
+  "open": 15599,
+  "new_today": 230,
+  "removed_today": 285,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -14,7 +14,7 @@
     {
       "name": "nflcareers",
       "ok": true,
-      "count": 42
+      "count": 37
     },
     {
       "name": "lions",
@@ -29,12 +29,12 @@
     {
       "name": "hudl",
       "ok": true,
-      "count": 55
+      "count": 56
     },
     {
       "name": "geniussports",
       "ok": true,
-      "count": 27
+      "count": 30
     },
     {
       "name": "seatgeek",
@@ -49,7 +49,7 @@
     {
       "name": "fanaticsfbg",
       "ok": true,
-      "count": 83
+      "count": 82
     },
     {
       "name": "theathletic",
@@ -64,7 +64,7 @@
     {
       "name": "flosports",
       "ok": true,
-      "count": 14
+      "count": 13
     },
     {
       "name": "novig",
@@ -79,12 +79,12 @@
     {
       "name": "brodie_rec_league",
       "ok": true,
-      "count": 51
+      "count": 59
     },
     {
       "name": "campusapps",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "ducerapartnerscampus",
@@ -94,7 +94,7 @@
     {
       "name": "financialtechnologypartners",
       "ok": true,
-      "count": 23
+      "count": 24
     },
     {
       "name": "glcadvisors",
@@ -109,7 +109,7 @@
     {
       "name": "saxllp",
       "ok": true,
-      "count": 16
+      "count": 15
     },
     {
       "name": "offdeal",
@@ -119,12 +119,12 @@
     {
       "name": "fourhands",
       "ok": true,
-      "count": 25
+      "count": 22
     },
     {
       "name": "capitalfarmcredit",
       "ok": true,
-      "count": 13
+      "count": 12
     },
     {
       "name": "successacademycharterschool",
@@ -153,8 +153,8 @@
     },
     {
       "name": "southwest",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 59
     },
     {
       "name": "tysonfoods",
@@ -184,7 +184,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 326
+      "count": 328
     },
     {
       "name": "blackrock",
@@ -219,27 +219,27 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 843
+      "count": 841
     },
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 621
+      "count": 613
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 382
+      "count": 381
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3374
+      "count": 3342
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3690
+      "count": 3672
     },
     {
       "name": "commercebank",
