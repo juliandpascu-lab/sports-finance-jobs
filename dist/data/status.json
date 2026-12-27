@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T02:41:59.969222Z",
+  "run_time": "2026-12-27T02:06:57.814151Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 49,
-  "open": 15564,
-  "new_today": 56,
-  "removed_today": 62,
+  "days_with_success": 50,
+  "open": 15551,
+  "new_today": 2,
+  "removed_today": 16,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -153,8 +153,8 @@
     },
     {
       "name": "southwest",
-      "ok": true,
-      "count": 58
+      "ok": false,
+      "count": 0
     },
     {
       "name": "tysonfoods",
@@ -173,8 +173,8 @@
     },
     {
       "name": "q2",
-      "ok": true,
-      "count": 94
+      "ok": false,
+      "count": 0
     },
     {
       "name": "umb",
@@ -198,8 +198,8 @@
     },
     {
       "name": "guggenheim",
-      "ok": true,
-      "count": 14
+      "ok": false,
+      "count": 0
     },
     {
       "name": "morningstar",
@@ -224,7 +224,7 @@
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 614
+      "count": 615
     },
     {
       "name": "experian",
@@ -234,7 +234,7 @@
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3301
+      "count": 3287
     },
     {
       "name": "jpmorgan",
