@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-28T02:31:08.114627Z",
+  "run_time": "2026-12-29T04:30:10.090585Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 51,
-  "open": 15530,
-  "new_today": 3,
-  "removed_today": 25,
+  "days_with_success": 52,
+  "open": 15439,
+  "new_today": 98,
+  "removed_today": 209,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -24,7 +24,7 @@
     {
       "name": "fccincinnati",
       "ok": true,
-      "count": 23
+      "count": 24
     },
     {
       "name": "hudl",
@@ -49,7 +49,7 @@
     {
       "name": "fanaticsfbg",
       "ok": true,
-      "count": 82
+      "count": 81
     },
     {
       "name": "theathletic",
@@ -119,12 +119,12 @@
     {
       "name": "fourhands",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     {
       "name": "capitalfarmcredit",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "name": "successacademycharterschool",
@@ -184,7 +184,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 326
+      "count": 320
     },
     {
       "name": "blackrock",
@@ -219,27 +219,27 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 842
+      "count": 834
     },
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 612
+      "count": 608
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 365
+      "count": 369
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3272
+      "count": 3246
     },
     {
       "name": "jpmorgan",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 3623
     },
     {
       "name": "commercebank",
