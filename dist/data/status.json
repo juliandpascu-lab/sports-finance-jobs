@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-30T03:08:50.267279Z",
+  "run_time": "2026-12-31T03:14:57.435382Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 53,
-  "open": 15365,
-  "new_today": 181,
-  "removed_today": 282,
+  "days_with_success": 54,
+  "open": 15331,
+  "new_today": 90,
+  "removed_today": 140,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -49,7 +49,7 @@
     {
       "name": "fanaticsfbg",
       "ok": true,
-      "count": 84
+      "count": 85
     },
     {
       "name": "theathletic",
@@ -119,12 +119,12 @@
     {
       "name": "fourhands",
       "ok": true,
-      "count": 21
+      "count": 22
     },
     {
       "name": "capitalfarmcredit",
       "ok": true,
-      "count": 12
+      "count": 10
     },
     {
       "name": "successacademycharterschool",
@@ -144,7 +144,7 @@
     {
       "name": "nutrabolt",
       "ok": true,
-      "count": 17
+      "count": 16
     },
     {
       "name": "fidelity",
@@ -163,8 +163,8 @@
     },
     {
       "name": "jbhunt",
-      "ok": true,
-      "count": 360
+      "ok": false,
+      "count": 0
     },
     {
       "name": "uasys",
@@ -184,7 +184,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 318
+      "count": 320
     },
     {
       "name": "blackrock",
@@ -219,27 +219,27 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 835
+      "count": 832
     },
     {
       "name": "rrdonnelley",
       "ok": true,
-      "count": 609
+      "count": 608
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 365
+      "count": 361
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3224
+      "count": 3175
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3622
+      "count": 3644
     },
     {
       "name": "commercebank",
