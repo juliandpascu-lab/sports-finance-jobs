@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-31T03:14:57.435382Z",
+  "run_time": "2027-01-01T03:24:57.291091Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 54,
-  "open": 15331,
-  "new_today": 90,
-  "removed_today": 140,
+  "days_with_success": 55,
+  "open": 15215,
+  "new_today": 45,
+  "removed_today": 179,
   "sources": [
     {
       "name": "baltimoreorioles",
@@ -14,7 +14,7 @@
     {
       "name": "nflcareers",
       "ok": true,
-      "count": 37
+      "count": 36
     },
     {
       "name": "lions",
@@ -49,7 +49,7 @@
     {
       "name": "fanaticsfbg",
       "ok": true,
-      "count": 85
+      "count": 86
     },
     {
       "name": "theathletic",
@@ -219,7 +219,7 @@
     {
       "name": "intuitive",
       "ok": true,
-      "count": 832
+      "count": 831
     },
     {
       "name": "rrdonnelley",
@@ -229,17 +229,17 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 361
+      "count": 364
     },
     {
       "name": "oraclecareers",
       "ok": true,
-      "count": 3175
+      "count": 3117
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3644
+      "count": 3584
     },
     {
       "name": "commercebank",
